@@ -1,5 +1,7 @@
 # Dropzone
 
+**[Download Dropzone](https://github.com/fortnitegamerdk1-dotcom/dropzone-app/raw/main/Dropzone.zip)** (Windows 11). Unzip it, open "Read me first.txt", then open Dropzone.exe.
+
 A coach that watches your own Fortnite matches and tells you what to do better. For Windows 11.
 
 - `Dropzone.exe` is the newest version.
