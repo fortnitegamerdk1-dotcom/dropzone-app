@@ -1,7 +1,7 @@
 {
- "build": 34,
+ "build": 35,
  "url": "Dropzone.exe",
- "sha256": "8ce56de0841a1a7e8eeec134f26406e5cdcf7f16ac5ba4c9f93a1499d5af58bc",
- "sig": "MEYCIQC+TEZak5FP6s2iMF/xRKwkX8z6vUa2nRsNZeLrUH4UKAIhAMquaTnVs7Mev276ULxhDyTJQfbbcAV5xa+8lJ9nlNMn",
+ "sha256": "e632220800011b2340558b4e65bc56658aef4969ef40d1c23ed24efe8eef7dd3",
+ "sig": "MEUCIGhbPhLtZpZRBMEzlqthbVFUyvI+Nc+nBe53+ITZZ+0QAiEA7tqY52ReHsCmdmdMnvyqXEEiiWKYiDbgcoga94HqHBI=",
  "notes": ""
 }
